@@ -193,6 +193,20 @@
           <div class="project-grid personal-project-grid">
             <article class="project-card is-coming reveal">
               <div class="project-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 2l8.66 5v10L12 22l-8.66-5V7z"></path><path d="M10.5 7.5h4"></path><path d="M13.5 7.5v6.5l-2 2H10l-1.5-1.5"></path></svg>
+                <span class="status-pill">En cours</span>
+              </div>
+              <div class="project-content">
+                <p class="project-kicker">Projet personnel</p>
+                <h2>Jarvis, mon assistant personnel</h2>
+                <p>Assistant IA avec tableau de bord : commande vocale, supervision du PC, maison connectée et surveillance du réseau.</p>
+                <div class="tags"><span>IA</span><span>Commande vocale</span><span>Domotique</span><span>Supervision</span></div>
+                <button class="text-link" type="button" data-modal-open="modal-jarvis">Voir le projet</button>
+              </div>
+            </article>
+
+            <article class="project-card is-coming reveal">
+              <div class="project-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"></rect><path d="M8 21h8"></path><path d="M12 17v4"></path><path d="M7 8h.01"></path><path d="M11 8h6"></path><path d="M7 12h.01"></path><path d="M11 12h6"></path></svg>
                 <span class="status-pill">Coming soon</span>
               </div>
@@ -418,6 +432,78 @@
         <div class="modal-section">
           <h3>Bilan reflexif personnel</h3>
           <p>J'ai mieux compris le role de la segmentation et du filtrage. Les ACL obligent a reflechir aux flux utiles avant de configurer, ce qui rapproche le projet d'une vraie logique d'entreprise.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="modal" id="modal-jarvis" role="dialog" aria-modal="true" aria-labelledby="modal-jarvis-title">
+      <div class="modal-panel">
+        <button class="modal-close" type="button" data-modal-close aria-label="Fermer">x</button>
+
+        <div class="modal-head">
+          <div class="modal-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2l8.66 5v10L12 22l-8.66-5V7z"></path><path d="M10.5 7.5h4"></path><path d="M13.5 7.5v6.5l-2 2H10l-1.5-1.5"></path></svg>
+          </div>
+          <div>
+            <h2 class="modal-title" id="modal-jarvis-title">Jarvis : mon assistant personnel</h2>
+            <div class="modal-meta">Projet personnel | En cours | Depuis déc. 2026</div>
+          </div>
+        </div>
+
+        <div class="modal-section">
+          <h3>Contexte</h3>
+          <p>
+            Jarvis est mon assistant personnel. Je voulais une seule interface pour piloter mon PC,
+            ma chambre et mon homelab à la voix, et voir d'un coup d'œil l'état de mes machines.
+          </p>
+        </div>
+
+        <div class="modal-section">
+          <h3>Ce qui est fait</h3>
+          <div class="modal-realisation-block"><div class="modal-realisation-title">Identité visuelle</div><p>Un logo avec un J anguleux dans un hexagone, décliné en version sombre, claire et monochrome, plus une icône d'application (PNG, SVG et .ico pour Windows).</p></div>
+          <div class="modal-realisation-block"><div class="modal-realisation-title">Maquette du tableau de bord</div><p>Au repos, seul le J s'affiche et il s'anime quand Jarvis parle. Chaque commande ouvre sa page : météo, maison connectée, musique, réseau, sécurité, actualités et agenda. Les infos du PC (processeur, mémoire, carte graphique, réseau, températures) restent affichées à gauche.</p></div>
+          <div class="modal-realisation-block"><div class="modal-realisation-title">Partie sécurité</div><p>Un onglet Réseau liste les appareils connectés et signale un appareil inconnu, que l'on peut bloquer ou approuver. Jarvis prévient tout seul quand ça arrive. L'onglet Sécurité reprend les alertes et l'état des machines du homelab.</p></div>
+        </div>
+
+        <div class="modal-section">
+          <h3>Prochaines étapes</h3>
+          <div class="modal-bullets">
+            <ul>
+              <li>Passer de la maquette au code.</li>
+              <li>Reconnaissance vocale avec le mot d'activation « Jarvis » et réponses à voix haute.</li>
+              <li>Lecture des vraies données du PC et du réseau.</li>
+              <li>Affichage des notifications de mon téléphone.</li>
+              <li>Hébergement sur un serveur cloud.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="modal-section">
+          <h3>Captures du projet</h3>
+          <div class="modal-gallery">
+            <figure class="modal-figure">
+              <a href="assets/projets/jarvis-logo.png" target="_blank" rel="noopener">
+                <img src="assets/projets/jarvis-logo.png" alt="Logo de Jarvis : un J dans un hexagone vert à côté du nom JARVIS" loading="lazy" />
+              </a>
+              <figcaption>Logo principal de Jarvis.</figcaption>
+            </figure>
+            <figure class="modal-figure">
+              <a href="assets/projets/jarvis-icone.png" target="_blank" rel="noopener">
+                <img src="assets/projets/jarvis-icone.png" alt="Icône d'application de Jarvis" loading="lazy" />
+              </a>
+              <figcaption>Icône de l'application.</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div class="modal-section">
+          <h3>Technologies</h3>
+          <div class="modal-tags"><span>IA</span><span>Interface web</span><span>Commande vocale</span><span>Domotique</span><span>Supervision</span></div>
+        </div>
+
+        <div class="modal-section">
+          <h3>Compétences visées</h3>
+          <div class="modal-bullets"><ul><li>Concevoir une interface claire pour superviser plusieurs systèmes.</li><li>Faire communiquer des services entre eux : PC, domotique et réseau.</li><li>Détecter un événement de sécurité sur le réseau et y réagir.</li></ul></div>
         </div>
       </div>
     </div>
